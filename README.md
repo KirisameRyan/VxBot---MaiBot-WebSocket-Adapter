@@ -236,7 +236,9 @@ LOG_LEVEL=DEBUG
 
 ## 📄 许可证
 
-本项目采用MIT许可证，详见LICENSE文件。
+KirisameRyan 编写的适配器代码和文档自此版本起采用 [MITNC-1.0](LICENSE)。此前按 [MIT 许可证](https://github.com/KirisameRyan/VxBot---MaiBot-WebSocket-Adapter/blob/7f9ad9dc2852bcb98af65100ab2218a9dc56a96c/LICENSE) 发布的版本仍适用原条款。
+
+`wxauto/` 中的第三方代码及其他依赖仍适用各自的许可。
 
 ## 🙏 致谢
 
